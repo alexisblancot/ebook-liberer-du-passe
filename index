@@ -1,0 +1,2464 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns:css="http://macVmlSchemaUri" xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta name=Titre content="">
+<meta name="Mots clés" content="">
+<meta http-equiv=Content-Type content="text/html; charset=macintosh">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 2008">
+<meta name=Originator content="Microsoft Word 2008">
+<link rel=File-List href="index_fichiers/filelist.xml">
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Template>Normal.dotm</o:Template>
+  <o:LastAuthor>Frédéric Gerland</o:LastAuthor>
+  <o:Revision>1</o:Revision>
+  <o:TotalTime>2</o:TotalTime>
+  <o:Created>2025-11-21T20:44:00Z</o:Created>
+  <o:LastSaved>2025-11-21T20:46:00Z</o:LastSaved>
+  <o:Pages>5</o:Pages>
+  <o:Words>1841</o:Words>
+  <o:Characters>10495</o:Characters>
+  <o:Lines>87</o:Lines>
+  <o:Paragraphs>20</o:Paragraphs>
+  <o:CharactersWithSpaces>12888</o:CharactersWithSpaces>
+  <o:Version>12.258</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:HyphenationZone>21</w:HyphenationZone>
+  <w:PunctuationKerning/>
+  <w:DrawingGridHorizontalSpacing>18 pt</w:DrawingGridHorizontalSpacing>
+  <w:DrawingGridVerticalSpacing>18 pt</w:DrawingGridVerticalSpacing>
+  <w:DisplayHorizontalDrawingGridEvery>0</w:DisplayHorizontalDrawingGridEvery>
+  <w:DisplayVerticalDrawingGridEvery>0</w:DisplayVerticalDrawingGridEvery>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:DontGrowAutofit/>
+   <w:DontAutofitConstrainedTables/>
+   <w:DontVertAlignInTxbx/>
+  </w:Compatibility>
+ </w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" LatentStyleCount="276">
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+@font-face
+	{font-family:Cambria;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-alt:"Times New Roman";
+	mso-font-charset:77;
+	mso-generic-font-family:roman;
+	mso-font-format:other;
+	mso-font-pitch:auto;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:"Menlo Regular";
+	panose-1:2 11 6 9 3 8 4 2 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:"Tipus de lletra del sistema";
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:AppleSystemUIFont;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-alt:Geneva;
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-format:other;
+	mso-font-pitch:auto;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:"\.AppleColorEmojiUI";
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-alt:Geneva;
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-format:other;
+	mso-font-pitch:auto;
+	mso-font-signature:3 0 0 0 1 0;}
+ /* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-ascii-font-family:Cambria;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Cambria;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Cambria;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+@page Section1
+	{size:595.0pt 842.0pt;
+	margin:70.85pt 70.85pt 70.85pt 70.85pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+table.MsoNormalTable
+	{mso-style-name:"Tableau Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-ascii-font-family:Cambria;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Cambria;
+	mso-hansi-theme-font:minor-latin;
+	mso-fareast-language:EN-US;}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1026"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=FR style='tab-interval:35.4pt'>
+
+<div class=Section1>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;!DOCTYPE html&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;html lang=&quot;fr&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;head&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;meta charset=&quot;UTF-8&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;title&gt;Ne laissez pas le passé vous
+empoisonner la vie&lt;/title&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;style&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>* {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>margin: 0;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>padding: 0;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>box-sizing: border-box;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>```<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>body {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-family: 'Georgia',
+serif;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>line-height: 1.7;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #2c3e50;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun: yes">&nbsp;</span><span
+style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>background: #f8f9fa;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.container {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>max-width: 800px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin: 0 auto;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>header {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background:
+linear-gradient(135deg, #667eea 0%, #764ba2 100%);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 60px 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>header h1 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 2.5em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>line-height: 1.2;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>header p {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.3em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>opacity: 0.95;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.pain-points {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 2px 10px
+rgba(0,0,0,0.1);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.pain-points h2 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #667eea;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 25px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.8em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.pain-points ul {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>list-style: none;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.pain-points li {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 15px 0 15px
+35px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>position: relative;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-bottom: 1px solid
+#eee;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.pain-points li:before {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>content: &quot;</span><span
+style='font-family:"Menlo Regular";mso-bidi-font-family:"Menlo Regular";
+color:#353535'>&#10007;</span><span style='font-family:AppleSystemUIFont;
+mso-bidi-font-family:AppleSystemUIFont;color:#353535'>&quot;;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>position: absolute;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>left: 0;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #e74c3c;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.5em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.solution {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: #e8f5e9;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;</span>padding: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-left: 5px solid
+#4caf50;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.solution h2 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #2e7d32;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.8em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.benefits {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 2px 10px
+rgba(0,0,0,0.1);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.benefits h2 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #667eea;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.8em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.benefit-item {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 25px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding-left: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>position: relative;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.benefit-item:before {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>content: &quot;</span><span
+style='font-family:"Tipus de lletra del sistema";mso-bidi-font-family:"Tipus de lletra del sistema";
+color:#353535'>&#10003;</span><span style='font-family:AppleSystemUIFont;
+mso-bidi-font-family:AppleSystemUIFont;color:#353535'>&quot;;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>position: absolute;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>left: 0;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #4caf50;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 2em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-weight: bold;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.benefit-item h3 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #764ba2;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 8px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.sommaire {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 2px 10px
+rgba(0,0,0,0.1);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.sommaire h2 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #667eea;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.8em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun: yes">&nbsp; </span><span
+style="mso-spacerun: yes">&nbsp;&nbsp;</span>.partie {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.partie h3 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #764ba2;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 15px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.3em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.chapitre {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 10px 0 10px
+25px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-left: 3px solid
+#e0e0e0;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 8px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.cta-box {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background:
+linear-gradient(135deg, #667eea 0%, #764ba2 100%);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 50px 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 5px 20px
+rgba(102, 126, 234, 0.4);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.cta-box h2 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 2em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.price {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 3em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-weight: bold;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin: 20px 0;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.price-note {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 0.9em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>opacity: 0.9;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.cta-button {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>display: inline-block;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #667eea;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 20px 50px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.3em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-weight: bold;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 50px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-decoration: none;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>transition: transform
+0.3s, box-shadow 0.3s;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 5px 15px
+rgba(0,0,0,0.2);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.cta-button:hover {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>transform: translateY(-3px);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 8px 25px
+rgba(0,0,0,0.3);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.guarantee {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: #fff3cd;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-left: 5px solid
+#ffc107;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.guarantee h3 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #856404;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 15px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.testimonial {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="mso-spacerun:
+yes">&nbsp;&nbsp;</span>box-shadow: 0 2px 10px rgba(0,0,0,0.1);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-style: italic;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.testimonial-author {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: right;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-top: 15px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-weight: bold;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #667eea;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.faq {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>background: white;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>border-radius: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 40px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>box-shadow: 0 2px 10px
+rgba(0,0,0,0.1);<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.faq h2 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #667eea;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 30px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>font-size: 1.8em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.faq-item {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 25px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>.faq-item h3 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #764ba2;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>margin-bottom: 10px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>footer {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>text-align: center;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>padding: 40px 20px;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>color: #7f8c8d;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>@media (max-width: 768px) {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>header h1 {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>font-size: 1.8em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>header p {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>font-size: 1.1em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>.price {<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>font-size: 2.5em;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;</span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>}<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;/style&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>```<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;/head&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;body&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;header&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;container&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h1&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#128216;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> Ne laissez pas le passé et les regrets vous empoisonner la
+vie&lt;/h1&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Le guide complet pour vous libérer du poids de votre passé et
+enfin avancer&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/header&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>```<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;div class=&quot;container&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;pain-points&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;h2&gt;Est-ce que
+cela vous parle ?&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;ul&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;li&gt;Vous ressassez sans cesse les mêmes erreurs du
+passé&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;li&gt;Vous vous demandez constamment &quot;et si j'avais fait
+autrement ?&quot;&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;li&gt;Vos regrets vous empêchent de profiter du présent&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;li&gt;Vous vous sentez paralysé(e) par la peur de reproduire les
+mêmes erreurs&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>&lt;li&gt;Vous avez du mal à
+vous pardonner certaines décisions&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;li&gt;Le poids de votre passé affecte votre confiance en
+vous&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;li&gt;Vous savez qu'il faut &quot;lâcher prise&quot; mais vous ne
+savez pas comment&lt;/li&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/ul&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;solution&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;h2&gt;Vous n'êtes
+pas condamné(e) à porter ce fardeau toute votre vie&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;p&gt;Le passé ne
+devrait pas dicter votre présent. Dans cet e-book, vous découvrirez une méthode
+complète et éprouvée pour comprendre, accepter et finalement vous libérer du
+poids de vos regrets.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;p
+style=&quot;margin-top: 20px;&quot;&gt;Ce n'est pas un livre de plus sur le
+développement personnel rempli de phrases creuses. C'est un &lt;strong&gt;guide
+pratique et psychologique&lt;/strong&gt; qui vous explique concrètement comment
+votre cerveau fonctionne et comment reprendre le contrôle.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;benefits&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;h2&gt;Ce que vous
+allez découvrir&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;benefit-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;Comprendre pourquoi vous ruminez&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Les mécanismes psychologiques qui expliquent pourquoi votre
+cerveau s'accroche au passé (et comment stopper ce cercle vicieux).&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;benefit-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;Identifier vos types de regrets&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Tous les regrets ne se valent pas. Apprenez à les distinguer
+pour mieux les traiter.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;benefit-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;Prendre du recul émotionnel&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Des techniques concrètes pour mettre de la distance avec vos
+émotions négatives sans les refouler.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;benefit-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;Recontextualiser votre passé&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Regardez vos erreurs avec un œil adulte et compassionnel, en
+tenant compte du contexte d'alors.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;benefit-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;Lâcher prise sans oublier&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Le vrai lâcher-prise ne signifie pas effacer le passé, mais
+relâcher son emprise émotionnelle sur vous.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;benefit-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;Construire un futur libéré&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Reprendre le contrôle de votre vie et devenir la personne que vous
+souhaitez être, sans être défini(e) par vos cicatrices.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;sommaire&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;h2&gt;</span><span
+style='font-family:"\.AppleColorEmojiUI";mso-bidi-font-family:"\.AppleColorEmojiUI";
+color:#353535'>&#128209;</span><span style='font-family:AppleSystemUIFont;
+mso-bidi-font-family:AppleSystemUIFont;color:#353535'> Au programme&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;partie&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;PARTIE I &#8212; Comprendre le poids du passé&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 1 : Pourquoi notre
+cerveau adore ressasser&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 2 : Les différents types
+de regrets&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 3 : Quand le passé
+devient toxique&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;partie&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;PARTIE II &#8212; Apprendre à prendre du recul&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 4 : Mettre de la distance
+avec ses émotions&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 5 : Recontextualiser le
+passé&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 6 : L'art du recul
+mental&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;partie&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;PARTIE III &#8212; Se détacher et avancer&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 7 : Lâcher prise sans
+&quot;oublier&quot;&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 8 : Reprogrammer ses
+habitudes mentales&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 9 : Se reconnecter au
+présent&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;div class=&quot;chapitre&quot;&gt;Chapitre 10 : Construire un futur
+qui n'est plus défini par le passé&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;cta-box&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;h2&gt;</span><span
+style='font-family:"\.AppleColorEmojiUI";mso-bidi-font-family:"\.AppleColorEmojiUI";
+color:#353535'>&#127873;</span><span style='font-family:AppleSystemUIFont;
+mso-bidi-font-family:AppleSystemUIFont;color:#353535'> Offre de
+lancement&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;price&quot;&gt;12,90€&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;p
+class=&quot;price-note&quot;&gt;Prix normal : 19,90€ • Économisez 7€&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;p
+style=&quot;margin-bottom: 30px;&quot;&gt;Accès immédiat • Format PDF • Lisible
+sur tous vos appareils&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;a href=&quot;#&quot;
+class=&quot;cta-button&quot;&gt;Commencer ma transformation
+maintenant&lt;/a&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;guarantee&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="mso-spacerun:
+yes">&nbsp;</span>&lt;h3&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#128737;</span><span
+lang=EN-US style='mso-ascii-font-family:"\.AppleColorEmojiUI";mso-hansi-font-family:
+"\.AppleColorEmojiUI";mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#65039;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> Garantie satisfait ou remboursé 30 jours&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;p&gt;Si cet e-book
+ne vous apporte pas les réponses et la clarté que vous cherchez, je vous
+rembourse intégralement. Sans question. Sans jugement.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;faq&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="mso-spacerun:
+yes">&nbsp;&nbsp;</span>&lt;h2&gt;Questions fréquentes&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;faq-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#128241;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> Sur quel format vais-je recevoir l'e-book ?&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Vous recevrez un PDF optimisé lisible sur ordinateur, tablette
+et smartphone. Dès votre achat, vous recevrez un lien de téléchargement par
+email.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;faq-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#9201;</span><span
+lang=EN-US style='mso-ascii-font-family:"\.AppleColorEmojiUI";mso-hansi-font-family:
+"\.AppleColorEmojiUI";mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#65039;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> Combien de temps faut-il pour le lire ?&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;L'e-book se lit en environ 2-3 heures. Mais l'important n'est
+pas de le lire vite, c'est de prendre le temps d'appliquer les exercices et
+réflexions proposés.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;faq-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#128179;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> Le paiement est-il sécurisé ?&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Absolument. Tous les paiements sont sécurisés et traités par
+des plateformes reconnues (Stripe/PayPal). Vos données bancaires ne sont jamais
+stockées.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;faq-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#128260;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> Et si ça ne fonctionne pas pour moi ?&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;Vous avez 30 jours pour demander un remboursement complet, sans
+avoir à vous justifier. Je prends le risque, pas vous.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div
+class=&quot;faq-item&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;h3&gt;</span><span style='font-family:"\.AppleColorEmojiUI";
+mso-bidi-font-family:"\.AppleColorEmojiUI";color:#353535'>&#127919;</span><span
+style='font-family:AppleSystemUIFont;mso-bidi-font-family:AppleSystemUIFont;
+color:#353535'> À qui s'adresse cet e-book ?&lt;/h3&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&lt;p&gt;À toute personne qui se sent prisonnière de son passé, qui
+rumine, qui a des regrets qui l'empêchent d'avancer. Que vous ayez 25 ou 65
+ans, ce guide s'adapte à votre situation.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;div class=&quot;cta-box&quot;&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;h2&gt;Prêt(e) à
+tourner la page ?&lt;/h2&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;p
+style=&quot;margin-bottom: 30px;&quot;&gt;Rejoignez les personnes qui ont
+décidé de ne plus laisser le passé diriger leur vie.&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;a href=&quot;#&quot;
+class=&quot;cta-button&quot;&gt;Oui, je veux me libérer maintenant&lt;/a&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;/div&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;footer&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;p&gt;© 2024 - Tous droits réservés | Contact
+: votre@email.com&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><span style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp; </span>&lt;p style=&quot;margin-top: 10px; font-size:
+0.9em;&quot;&gt;Mentions légales | CGV | Politique de confidentialité&lt;/p&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;/footer&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>```<o:p></o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='mso-pagination:none;mso-layout-grid-align:none;
+text-autospace:none'><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;/body&gt;<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:AppleSystemUIFont;mso-bidi-font-family:
+AppleSystemUIFont;color:#353535'>&lt;/html&gt;</span></p>
+
+</div>
+
+</body>
+
+</html>
